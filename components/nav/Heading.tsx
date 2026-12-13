@@ -6,7 +6,7 @@ export const Heading = () => {
   return (
     <header className={styles.heading}>
       <MyLinks />
-      <OutlineButton onClick={() => window.open("/Mowahid_Latif_Resume.pdf")}>
+      <OutlineButton onClick={() => window.open("/Mowahid_Latif_SWE_Resume.pdf", "_blank", "noopener,noreferrer")}>
         My Resume
       </OutlineButton>
     </header>
